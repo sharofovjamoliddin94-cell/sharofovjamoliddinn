@@ -1,0 +1,2 @@
+# sharofovjamoliddinn
+jamoliddin
